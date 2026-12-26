@@ -5,7 +5,7 @@ import { FaXTwitter } from "react-icons/fa6";
 export default function Footer() {
   return (
     <footer className="bg-[#1F2937] text-gray-300 mt-16 no-print">
-      <div className="max-w-7xl mx-auto px-4 py-12 grid gap-10 md:grid-cols-3">
+      <div className="max-w-7xl mx-auto px-4 py-12 grid gap-10 md:grid-cols-4">
         <div>
           <p className="flex items-center gap-2 font-bold text-xl text-white">
             <span className="bg-[#B91C1C] text-white p-2 rounded-lg"><FaTint /></span>RoktoSetu
@@ -33,6 +33,15 @@ export default function Footer() {
             <li><Link className="hover:text-white" href="/funding">Funding</Link></li>
             <li><Link className="hover:text-white" href="/login">Login</Link></li>
             <li><Link className="hover:text-white" href="/register">Register</Link></li>
+          </ul>
+        </div>
+        <div>
+          <h3 className="text-white font-semibold mb-3">Company</h3>
+          <ul className="space-y-2 text-sm">
+            <li><Link className="hover:text-white" href="/about">About Us</Link></li>
+            <li><Link className="hover:text-white" href="/contact">Contact Us</Link></li>
+            <li><Link className="hover:text-white" href="/terms">Terms and Conditions</Link></li>
+            <li><Link className="hover:text-white" href="/privacy">Privacy Policy</Link></li>
           </ul>
         </div>
         <div>
