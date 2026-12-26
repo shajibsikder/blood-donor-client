@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: #FAF7F2; color: #1F2937; }
+.card-box { @apply bg-white border border-[#E7E0D6] rounded-lg shadow-sm; }
+.input-field { @apply input input-bordered w-full bg-white rounded-lg focus:outline-none focus:border-[#B91C1C]; }
+.select-field { @apply select select-bordered w-full bg-white rounded-lg focus:outline-none focus:border-[#B91C1C]; }
+.label-text2 { @apply block text-sm font-medium mb-1; }
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+}
