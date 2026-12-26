@@ -6,7 +6,7 @@ upazila; patients (or their families) post donation requests, search donors
 nearby, and donors confirm a request to donate. The app also supports funding
 contributions and role-based dashboards for donors, volunteers and admins.
 
-**Live URL:** https://your-live-site-url.example (replace after deployment)
+**Live URL:** https://blood-donor-client-six.vercel.app
 
 ## Features
 
