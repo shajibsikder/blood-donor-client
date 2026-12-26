@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
 import { signIn } from "@/lib/auth-client";
+import GoogleButton from "@/components/GoogleButton";
 
 export default function LoginPage() {
   const [email, setEmail] = useState("");
@@ -35,6 +36,7 @@ export default function LoginPage() {
             {busy ? "Logging in..." : "Login"}
           </button>
         </form>
+        <GoogleButton />
         <p className="text-sm text-center mt-5">New to RoktoSetu? <Link href="/register" className="text-[#B91C1C] font-semibold">Register as a donor</Link></p>
       </div>
     </div>

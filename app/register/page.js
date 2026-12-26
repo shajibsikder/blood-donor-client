@@ -6,6 +6,7 @@ import toast from "react-hot-toast";
 import GeoSelects from "@/components/GeoSelects";
 import { signUp } from "@/lib/auth-client";
 import { BLOOD_GROUPS } from "@/lib/constants";
+import GoogleButton from "@/components/GoogleButton";
 
 const IMAGEBB_KEY = process.env.NEXT_PUBLIC_IMAGEBB_API_KEY;
 
@@ -79,6 +80,7 @@ export default function RegisterPage() {
             </button>
           </div>
         </form>
+        <GoogleButton />
         <p className="text-sm text-center mt-5">Already have an account? <Link href="/login" className="text-[#B91C1C] font-semibold">Login</Link></p>
       </div>
     </div>

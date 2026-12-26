@@ -42,6 +42,11 @@ export default function ProfilePage() {
   return (
     <div className="max-w-2xl">
       <h1 className="text-2xl font-bold">My Profile</h1>
+      {(!saved.bloodGroup || !saved.district || !saved.upazila) && (
+        <p className="mt-4 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-sm px-4 py-3">
+          Please complete your blood group, district and upazila below so patients can find you in donor search.
+        </p>
+      )}
       <form onSubmit={save} className="card-box p-6 mt-6">
         <div className="flex items-center gap-4">
           {saved.image
