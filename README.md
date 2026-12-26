@@ -67,7 +67,6 @@ Dashboard -> All Users.
 
 ## Notes
 
-- Replace the sample helpline number (+880 9612-345678) in the footer and home
   contact section with a real number before going live.
 - District/upazila data lives in `data/bd-geo.json`.
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaTint, FaFacebookF, FaYoutube, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaTint, FaFacebookF, FaLinkedinIn, FaGithub, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
@@ -15,8 +15,13 @@ export default function Footer() {
             across Bangladesh, district by district, upazila by upazila.
           </p>
           <div className="flex gap-2 mt-4">
-            {[FaFacebookF, FaXTwitter, FaYoutube].map((Icon, i) => (
-              <a key={i} href="#" aria-label="Social link" className="bg-white/10 hover:bg-[#B91C1C] p-2.5 rounded-lg text-white"><Icon size={15} /></a>
+            {[
+              { Icon: FaFacebookF, href: "https://www.facebook.com/shajibno1", label: "Facebook" },
+              { Icon: FaLinkedinIn, href: "https://www.linkedin.com/in/shajibsikder", label: "LinkedIn" },
+              { Icon: FaXTwitter, href: "https://x.com/shajibno1", label: "X" },
+              { Icon: FaGithub, href: "https://github.com/shajibsikder", label: "GitHub" },
+            ].map(({ Icon, href, label }) => (
+              <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label} className="bg-white/10 hover:bg-[#B91C1C] p-2.5 rounded-lg text-white"><Icon size={15} /></a>
             ))}
           </div>
         </div>
@@ -33,7 +38,7 @@ export default function Footer() {
         <div>
           <h3 className="text-white font-semibold mb-3">Contact</h3>
           <ul className="space-y-2 text-sm">
-            <li className="flex gap-2"><FaPhoneAlt className="mt-0.5 text-red-400" /> Helpline: +880 9612-345678</li>
+            <li className="flex gap-2"><FaPhoneAlt className="mt-0.5 text-red-400" /> Helpline: <a className="hover:text-white" href="tel:+8801732763317">+880 1732-763317</a></li>
             <li className="flex gap-2"><FaEnvelope className="mt-0.5 text-red-400" /> support@roktosetu.org</li>
             <li className="flex gap-2"><FaMapMarkerAlt className="mt-0.5 text-red-400" /> Dhaka, Bangladesh</li>
           </ul>

@@ -138,7 +138,7 @@ export default function HomePage() {
         <div className="lg:col-span-2">
           <h2 className="text-2xl md:text-3xl font-bold">Contact Us</h2>
           <p className="text-gray-600 text-sm mt-2 leading-relaxed">Questions, corrections, or want to run a blood donation camp with us? Write to us.</p>
-          <p className="flex items-center gap-2 mt-5 font-medium"><FaPhoneAlt className="text-[#B91C1C]" /> Helpline: +880 9612-345678</p>
+          <p className="flex items-center gap-2 mt-5 font-medium"><FaPhoneAlt className="text-[#B91C1C]" /> Helpline: +880 1732-763317</p>
           <p className="flex items-center gap-2 mt-2 font-medium"><FaEnvelope className="text-[#B91C1C]" /> support@roktosetu.org</p>
         </div>
         <form onSubmit={sendContact} className="card-box p-6 lg:col-span-3 grid sm:grid-cols-2 gap-4">
