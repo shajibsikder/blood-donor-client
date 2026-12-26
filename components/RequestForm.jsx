@@ -2,7 +2,6 @@
 import GeoSelects from "./GeoSelects";
 import { BLOOD_GROUPS } from "@/lib/constants";
 
-// Shared create/edit form. `form` holds all fields, `set` updates one field.
 export default function RequestForm({ form, set, onSubmit, submitLabel, busy, requesterName, requesterEmail, disabled = false }) {
   return (
     <form onSubmit={onSubmit} className="card-box p-6 grid sm:grid-cols-2 gap-4">
@@ -39,6 +38,7 @@ export default function RequestForm({ form, set, onSubmit, submitLabel, busy, re
     </form>
   );
 }
+
 export const EMPTY_REQUEST = {
   recipientName: "", recipientDistrict: "", recipientUpazila: "", hospitalName: "",
   fullAddress: "", bloodGroup: "", donationDate: "", donationTime: "", requestMessage: "",

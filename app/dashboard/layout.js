@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import toast from "react-hot-toast";
-import { FaTint, FaBars, FaTimes, FaHome, FaList, FaPlusCircle, FaUser, FaUsers, FaHandHoldingHeart, FaSignOutAlt, FaArrowLeft } from "react-icons/fa";
+import { FaTint, FaBars, FaHome, FaList, FaPlusCircle, FaUser, FaUsers, FaHandHoldingHeart, FaSignOutAlt, FaArrowLeft } from "react-icons/fa";
 import AuthGuard from "@/components/AuthGuard";
 import { useSession, signOut } from "@/lib/auth-client";
 import { apiFetch, clearToken } from "@/lib/api";

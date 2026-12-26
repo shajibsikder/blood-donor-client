@@ -1,7 +1,6 @@
 "use client";
 import geo from "@/data/bd-geo.json";
 
-// District select filters the upazila select.
 export default function GeoSelects({ district, upazila, onDistrict, onUpazila, required = true, disabled = false }) {
   const upazilas = geo.find((g) => g.district === district)?.upazilas || [];
   return (

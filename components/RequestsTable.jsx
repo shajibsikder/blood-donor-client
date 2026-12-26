@@ -7,9 +7,7 @@ import StatusBadge from "./StatusBadge";
 import { apiFetch } from "@/lib/api";
 import { formatDate, STATUSES } from "@/lib/constants";
 
-// Shared table. Props decide which actions are visible:
-// canEdit / canDelete (owner or admin), canFinish (done/cancel when inprogress),
-// statusOnly (volunteer: change status from a dropdown, nothing else).
+// Props decide the actions: edit/delete, finish, or status-only for volunteers.
 export default function RequestsTable({ requests, canEdit = false, canDelete = false, canFinish = false, statusOnly = false, onChanged }) {
   const [deleteTarget, setDeleteTarget] = useState(null);
   const [busy, setBusy] = useState(false);

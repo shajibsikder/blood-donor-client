@@ -40,7 +40,6 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* Banner */}
       <section className="max-w-7xl mx-auto px-4 pt-12 pb-10 grid lg:grid-cols-2 gap-10 items-center">
         <div>
           <p className="text-[#B91C1C] font-semibold text-sm uppercase tracking-wide">Blood donation, made simple</p>
@@ -77,8 +76,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Urgent requests */}
       <section className="max-w-7xl mx-auto px-4 py-8">
         <div className="flex items-end justify-between gap-4 mb-5">
           <div>
@@ -91,8 +88,6 @@ export default function HomePage() {
           : requests.length === 0 ? <EmptyState title="No pending requests" text="Good news - there are no urgent requests right now. Check back soon." />
           : <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{requests.map((r) => <RequestCard key={r._id} r={r} />)}</div>}
       </section>
-
-      {/* How it works */}
       <section className="bg-white border-y border-[#E7E0D6] py-12 mt-6">
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center">How It Works</h2>
@@ -111,8 +106,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Eligibility + compatibility */}
       <section className="max-w-7xl mx-auto px-4 py-12 grid lg:grid-cols-2 gap-8">
         <div>
           <h2 className="text-2xl md:text-3xl font-bold">Who Can Donate?</h2>
@@ -141,8 +134,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* Contact */}
       <section className="max-w-7xl mx-auto px-4 pb-4 grid lg:grid-cols-5 gap-8">
         <div className="lg:col-span-2">
           <h2 className="text-2xl md:text-3xl font-bold">Contact Us</h2>

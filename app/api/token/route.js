@@ -3,7 +3,6 @@ import { headers } from "next/headers";
 import jwt from "jsonwebtoken";
 import { auth } from "@/lib/auth";
 
-// The Express server verifies this JWT for private API calls.
 export async function GET() {
   const session = await auth.api.getSession({ headers: await headers() });
   if (!session?.user?.email) {

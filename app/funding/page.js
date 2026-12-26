@@ -84,4 +84,5 @@ function Funding() {
     </div>
   );
 }
+
 export default function FundingPage() { return <AuthGuard><Funding /></AuthGuard>; }

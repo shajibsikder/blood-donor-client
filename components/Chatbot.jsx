@@ -2,7 +2,6 @@
 import { useRef, useState, useEffect } from "react";
 import { FaComments, FaTimes, FaPaperPlane } from "react-icons/fa";
 
-// Simple keyword-based helper. No external API is used.
 const ANSWERS = [
   { keys: ["who can", "eligible", "eligibility", "যোগ্যতা", "কে রক্ত দিতে", "বয়স", "age", "weight", "ওজন"],
     text: "Generally you can donate if you are 18-65 years old, weigh at least 50 kg, and are healthy and feeling well. You should not donate if you have a fever, infection, or certain long-term illnesses. The blood bank will do a quick health check first." },
