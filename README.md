@@ -1,79 +1,232 @@
-# RoktoSetu - Blood Donation App (Client)
 
-RoktoSetu connects voluntary blood donors with people who urgently need blood
-across Bangladesh. Donors register with their blood group, district and
-upazila; patients (or their families) post donation requests, search donors
-nearby, and donors confirm a request to donate. The app also supports funding
-contributions and role-based dashboards for donors, volunteers and admins.
+# RoktoSetu — Blood Donation Platform
 
-**Live URL:** https://blood-donor-client-six.vercel.app
+RoktoSetu is a blood donation platform built to connect voluntary blood donors with people in need of blood across Bangladesh. Users can search for donors by blood group and location, manage donation requests, and coordinate donations through role-based dashboards.
+
+**Live Demo:** https://blood-donor-client-six.vercel.app
 
 ## Features
 
-- Home page with banner, urgent pending requests, how it works, donor
-  eligibility, blood group compatibility table and a contact form
-- Public pending donation requests with pagination
-- Private request details with a Donate confirmation modal
-- Donor search by blood group, district and upazila (64 districts), with
-  Download / Print PDF of the results
-- Email/password registration and login with BetterAuth (avatar upload via ImageBB)
-- Funding page with payment redirect and success/fail/cancel pages
-- Role-based dashboard (donor / volunteer / admin) with sidebar layout
-- Donor: recent requests, my requests with status filter, create/edit/delete,
-  mark done/cancel, profile editing
-- Admin: stats cards, daily/weekly/monthly requests chart, all users
-  (block/unblock, make volunteer/admin), all requests management
-- Volunteer: all requests with status update only
-- Built-in chatbot answering common blood donation questions (English + Bangla keywords)
+### Public Features
+- Responsive homepage with donation information and guidance.
+- Browse pending blood donation requests with pagination.
+- Search donors by blood group, district, and upazila.
+- Location support for all 64 districts of Bangladesh.
+- View detailed donation request information after login.
+- Blood group compatibility reference.
+- About, Contact, Terms, and Privacy pages.
+- Built-in chatbot for common blood donation questions in English and Bangla.
+
+### Authentication
+- Email and password authentication.
+- Google sign-in.
+- User registration and login with Better Auth.
+- Profile image upload using ImageBB.
+- Protected routes and authenticated sessions.
+
+### Donation Management
+- Create and submit blood donation requests.
+- View and manage personal donation requests.
+- Edit and delete donation requests.
+- Track request status.
+- Mark donations as completed or cancelled.
+- Confirm donation participation through a confirmation modal.
+
+### Role-Based Dashboards
+
+| Role | Capabilities |
+|---|---|
+| Donor | Manage profile and personal donation requests. |
+| Volunteer | View donation requests and update their statuses. |
+| Admin | Manage users, roles, donation requests, and platform statistics. |
+
+### Admin Dashboard
+- Platform statistics overview.
+- Daily, weekly, and monthly request analytics.
+- Block and unblock users.
+- Assign volunteer and admin roles.
+- Manage donation requests.
+
+### Funding
+- Funding contribution page.
+- Payment gateway redirection.
+- Payment success, failure, and cancellation pages.
+
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Framework | Next.js 15 |
+| Frontend | React 19 |
+| Styling | Tailwind CSS, DaisyUI |
+| Authentication | Better Auth |
+| Database | MongoDB |
+| Authorization | JSON Web Token (JWT) |
+| Charts | Recharts |
+| Notifications | React Hot Toast |
+| Icons | React Icons |
+| Image Upload | ImageBB |
+
+## Project Structure
+
+```text
+blood-donor-client/
+├── app/
+│   ├── about/
+│   ├── api/
+│   │   ├── auth/
+│   │   └── token/
+│   ├── contact/
+│   ├── dashboard/
+│   │   ├── all-blood-donation-request/
+│   │   ├── all-users/
+│   │   ├── create-donation-request/
+│   │   ├── edit-donation-request/
+│   │   ├── my-donation-requests/
+│   │   ├── profile/
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── donation-requests/
+│   │   ├── [id]/
+│   │   └── page.js
+│   ├── funding/
+│   │   ├── cancel/
+│   │   ├── fail/
+│   │   ├── success/
+│   │   └── page.js
+│   ├── login/
+│   ├── privacy/
+│   ├── register/
+│   ├── search/
+│   ├── terms/
+│   ├── globals.css
+│   ├── layout.js
+│   └── page.js
+├── components/
+│   ├── AuthGuard.jsx
+│   ├── Chatbot.jsx
+│   ├── EmptyState.jsx
+│   ├── Footer.jsx
+│   ├── GeoSelects.jsx
+│   ├── GoogleButton.jsx
+│   ├── LoadingSpinner.jsx
+│   ├── Navbar.jsx
+│   ├── Pagination.jsx
+│   ├── RequestCard.jsx
+│   ├── RequestForm.jsx
+│   ├── RequestsTable.jsx
+│   ├── SiteChrome.jsx
+│   └── StatusBadge.jsx
+├── data/
+│   └── bd-geo.json
+├── lib/
+│   ├── api.js
+│   ├── auth-client.js
+│   ├── auth.js
+│   └── constants.js
+├── .env.example
+├── .gitignore
+├── jsconfig.json
+├── next.config.mjs
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+└── tailwind.config.js
+```
 
 ## Packages Used
 
-- next, react, react-dom
-- tailwindcss, daisyui, postcss, autoprefixer
-- better-auth, mongodb, jsonwebtoken
-- recharts (dashboard chart)
-- react-hot-toast, react-icons
+**Dependencies**
+- `next`
+- `react`
+- `react-dom`
+- `better-auth`
+- `mongodb`
+- `jsonwebtoken`
+- `recharts`
+- `react-hot-toast`
+- `react-icons`
 
-## Setup
+**Development Dependencies**
+- `tailwindcss`
+- `daisyui`
+- `postcss`
+- `autoprefixer`
 
-```bash
-npm install
-cp .env.example .env.local   # then fill in the values below
-npm run dev                  # http://localhost:3000
-```
+## Getting Started
 
-The backend (Express) server must be running separately, by default at
-`http://localhost:5000` (`NEXT_PUBLIC_API_URL`).
+### Prerequisites
+- Node.js
+- npm
+- MongoDB database
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/shajibsikder/blood-donor-client.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd blood-donor-client
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create the environment configuration file:
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+5. Add the required values to `.env.local`.
+
+6. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+7. Open http://localhost:3000 in your browser.
 
 ## Environment Variables
 
-| Variable | Purpose |
-| --- | --- |
-| `MONGODB_URI` | MongoDB connection string (BetterAuth user store) |
-| `MONGODB_DB_NAME` | Database name (default `roktosetu`) |
-| `BETTER_AUTH_SECRET` | Secret for BetterAuth sessions |
-| `BETTER_AUTH_URL` | App URL, e.g. `http://localhost:3000` |
-| `NEXT_PUBLIC_BETTER_AUTH_URL` | Same URL, exposed to the browser |
-| `NEXT_PUBLIC_API_URL` | Backend API URL, e.g. `http://localhost:5000` |
-| `JWT_SECRET` | Signs the JWT sent to the backend (must match the server) |
-| `NEXT_PUBLIC_IMAGEBB_API_KEY` | ImageBB key for avatar upload (optional; registration works without it) |
+Configure the following variables in `.env.local`:
 
-## Creating an Admin
-
-Register normally through the site, then change that user's `role` field to
-`admin` directly in the MongoDB `user` collection (for example with MongoDB
-Compass). After that, the admin can promote other users from
-Dashboard -> All Users.
-
-## Notes
-
-  contact section with a real number before going live.
-- District/upazila data lives in `data/bd-geo.json`.
-
-## Run Commands
-
-```bash
-npm run dev     # development server on port 3000
-npm run build   # production build
-npm run start   # production server on port 3000
+```env
+MONGODB_URI=mongodb://localhost:27017/roktosetu
+MONGODB_DB_NAME=roktosetu
+BETTER_AUTH_SECRET=change-this-to-a-long-random-secret
+BETTER_AUTH_URL=http://localhost:3000
+NEXT_PUBLIC_BETTER_AUTH_URL=http://localhost:3000
+NEXT_PUBLIC_API_URL=http://localhost:5000
+JWT_SECRET=change-this-to-another-long-random-secret
+NEXT_PUBLIC_IMAGEBB_API_KEY=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
 ```
+
+Use your own credentials and secrets for production.
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the application for production |
+| `npm run start` | Start the production server |
+
+## Backend Repository
+
+https://github.com/shajibsikder/blood-donor-server
+
+## Live Application
+
+https://blood-donor-client-six.vercel.app
